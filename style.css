@@ -275,19 +275,27 @@ img:fullscreen {
   color: var(--text);
 }
 .btn-primary {
-  background: var(--accent);
+  /* background: var(--accent); */
+  background: #1d5c4a;
   color: white !important;
   border-color: var(--accent);
 }
 .btn-primary a {
-  background: var(--accent);
+  /* background: var(--accent); */
+  background: #1d5c4a;
   color: white !important;
-  border-color: var(--accent);
+  /* border-color: var(--accent); */
   text-decoration: none;
 }
 .btn-primary:hover {
-  background: var(--accent-mid);
+  /* background: var(--accent-mid); */
+  background: #2e7d5f;
   border-color: var(--accent-mid);
+}
+.btn-primary a:hover {
+  /* background: var(--accent-mid); */
+  background: #2e7d5f;
+  /* border-color: var(--accent-mid); */
 }
 .btn-sm {
   padding: 0.28rem 0.7rem;
