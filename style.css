@@ -1140,6 +1140,9 @@ input[type="checkbox"]:checked + span {
   }
 }
 @media (max-width: 560px) {
+  .card {
+    overflow-y: hidden;
+  }
   .row {
     grid-template-columns: 150px 1fr;
     gap: 10px;
