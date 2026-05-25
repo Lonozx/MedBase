@@ -1144,6 +1144,9 @@ input[type="checkbox"]:checked + span {
     grid-template-columns: 150px 1fr;
     gap: 10px;
   }
+  .radio-group input {
+    width: 40%;
+  }
   .radio-group,
   .checkbox-group {
     gap: 5px;
