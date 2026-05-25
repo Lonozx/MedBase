@@ -1141,7 +1141,7 @@ input[type="checkbox"]:checked + span {
 }
 @media (max-width: 560px) {
   .row {
-    grid-template-columns: 235px 1fr;
+    grid-template-columns: 170px 1fr;
     gap: 10px;
   }
   .card {
