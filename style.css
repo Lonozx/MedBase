@@ -1140,6 +1140,21 @@ input[type="checkbox"]:checked + span {
   }
 }
 @media (max-width: 560px) {
+  .row {
+    grid-template-columns: 235px 1fr;
+    gap: 10px;
+  }
+  .card {
+    max-width: 90vw;
+  }
+  .date-time {
+    display: flex;
+    flex-wrap: wrap;
+  }
+  .radio-group {
+    display: flex;
+    flex-wrap: wrap;
+  }
   .mobile_mod {
     width: 85vw;
   }
